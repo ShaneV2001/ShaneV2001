@@ -2,7 +2,6 @@
 
 <p align="center">
   <b>Founding Engineer</b> · <b>MAS-CS @ UPenn</b> · Biology & Applied Math @ Stony Brook<br/>
-  I build secure, multi-tenant SaaS systems — and I came to software by way of bioinformatics.
 </p>
 
 <p align="center">
